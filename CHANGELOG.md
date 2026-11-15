@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.1: Download repository for APKs and docs (2026-11-15)
+
+- APK downloads and the user guide now have their own repository: EasyNasVideosViewer (this one holds no source code).
+- The in-app update check now reads releases from that repository. Make the GitHub access token for **EasyNasVideosViewer** (Contents: read-only).
+
 ## v1.1.0: Thumbnails for old formats, in-app updates, crash reports and tests (2026-11-15)
 
 **Thumbnails**
