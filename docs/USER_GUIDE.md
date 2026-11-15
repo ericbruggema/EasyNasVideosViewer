@@ -1,0 +1,215 @@
+# EasyNasVideosViewer – User guide
+
+This guide walks through every part of the app, from connecting your first NAS to tidying up your video folders.
+All screenshots are from a phone running the app against a test NAS.
+
+**Contents**
+
+1. [Install](#1-install)
+2. [Connect a NAS](#2-connect-a-nas)
+3. [Gallery](#3-gallery)
+4. [Folders](#4-folders)
+5. [Player](#5-player)
+6. [Move, copy, rename and delete](#6-move-copy-rename-and-delete)
+7. [New tab](#7-new-tab)
+8. [Offline videos](#8-offline-videos)
+9. [Tablets](#9-tablets)
+10. [Settings](#10-settings)
+11. [Updates and crash reports](#11-updates-and-crash-reports)
+12. [Troubleshooting](#12-troubleshooting)
+
+---
+
+## 1. Install
+
+1. Open the [latest release](https://github.com/ericbruggema/EasyNasVideosViewer/releases/latest) on your phone or tablet and download `EasyNasVideosViewer-<version>.apk`.
+2. Open the file. Android asks once to allow installs from your browser or file manager; allow it.
+3. You need Android 8.0 or newer. Phone and tablet use the same APK.
+
+Updates install over the old version and keep your NAS devices, thumbnails and settings.
+
+## 2. Connect a NAS
+
+On first start the app scans your home network. It finds NAS devices by name (Synology, QNAP and others), and checks the usual ports for SMB, the Synology API, WebDAV and SFTP.
+
+| Scanning finds your NAS | Log in | Pick video folders |
+|---|---|---|
+| ![NAS found](screenshots/wizard-found.png) | ![Login](screenshots/wizard-login.png) | ![Pick folders](screenshots/pick-folders.png) |
+
+1. Tap your NAS in the list.
+2. Choose how to connect when more than one way is available. **SMB** works on every NAS and is the best default.
+3. Enter your NAS user name and password, or tick **Log in as guest**. The password is stored encrypted on the device.
+4. Pick the folders that hold your videos, or leave it at **Whole NAS**. Tick folders to include them; tap the arrow to open a folder.
+
+### Add a NAS by hand
+
+If the scan doesn't find your NAS (another subnet, a VPN, or a NAS that sleeps), tap **Advanced: enter address manually**.
+
+![Add NAS manually](screenshots/add-nas.png)
+
+| Protocol | Default port | Notes |
+|---|---|---|
+| Synology API | 5000 / 5001 (HTTPS) | Fast server-side moves and thumbnails. Accounts with 2-step verification can't use it; use SMB instead. |
+| SMB | 445 | Works on all NAS brands. Leave the path empty to see all shares. |
+| WebDAV | 5005 / 5006 (HTTPS) | Switch on WebDAV on the NAS first. |
+| SFTP | 22 | Switch on SSH/SFTP on the NAS first. |
+| DLNA | – | Read-only: watch, but no move, rename or delete. |
+
+You can add as many NAS devices as you like. Manage them later under **Settings → Connections**.
+
+## 3. Gallery
+
+The Gallery shows every video from all your folders as a grid of thumbnails. Thumbnails are cached, so the second visit is instant.
+
+| Grid | Sort | Filters |
+|---|---|---|
+| ![Gallery](screenshots/gallery-grid.png) | ![Sort](screenshots/sort.png) | ![Filters](screenshots/filters.png) |
+
+- **Tap** a video to play it. The rest of the grid becomes the play queue.
+- **Pinch** the grid to make thumbnails bigger or smaller.
+- **Search** (magnifier) finds videos by file name.
+- **Sort**: name A to Z or Z to A, newest or oldest, largest or smallest.
+- **Shuffle** (crossed arrows) plays everything in random order.
+- **More menu**: Random video, Thumbnails with details (name, size, date), Filters, Reload and Settings.
+- **Filters**: by format (modern formats or older ones like AVI and MPEG), by size, and by NAS.
+- Videos without a thumbnail yet show their format (MP4, AVI…). Thumbnails fill in as they are made.
+- The bottom bar hides while you scroll down, and comes back when you scroll up.
+
+### Select several videos
+
+| Long-press to select | Quick preview |
+|---|---|
+| ![Select](screenshots/select.png) | ![Preview](screenshots/preview.png) |
+
+**Long-press** a video to start selecting, then tap more videos. The top bar then offers Move, Delete, Select all and more (Copy, Download, Save to phone, Share).
+A long-press also plays a short muted preview inside the tile, so you can see what a video is before you open it.
+
+## 4. Folders
+
+| NAS devices | Browse a folder |
+|---|---|
+| ![Folders](screenshots/folders.png) | ![Browse](screenshots/browse.png) |
+
+The Folders tab lists your NAS devices and their video folders.
+
+- Tap a folder to open it as its own gallery, with subfolders shown as tiles at the top.
+- The **star** makes a folder a favourite; favourites and recently used folders sit at the top of the list.
+- The **tree view** button switches between a list and an expandable tree.
+- The **new folder** button creates a folder on the NAS.
+- The breadcrumb (Home NAS › videos) jumps back to any parent folder.
+- Long-press a folder to hide it from the gallery. Find hidden folders again under **Settings → Privacy**.
+
+## 5. Player
+
+| Controls | Old formats play in VLC |
+|---|---|
+| ![Player](screenshots/player-controls.png) | ![VLC](screenshots/player-vlc.png) |
+
+The player opens full screen. Tap once to show or hide the controls.
+
+| Gesture | What it does |
+|---|---|
+| Swipe left / right | Next or previous video (can be set to up / down) |
+| Tap the left or right edge | Previous or next video |
+| Double-tap left / right | Jump back or forward 10 seconds (adjustable) |
+| Swipe up / down on the left half | Brightness |
+| Swipe up / down on the right half | Volume |
+| Pinch | Zoom up to 8× (adjustable to 20×); drag to pan |
+
+The bottom bar has sound on/off, repeat, shuffle and screen rotation lock, plus **Move** and **Delete** for the video you are watching.
+The title bar shows the position in the queue (for example 12 / 16) and which engine plays it.
+
+**Two playback engines.** Modern files (MP4, MKV, WebM, MOV) play in the fast built-in Media3 engine. When a file uses an older format or codec (AVI, MPEG, WMV, 3GP, DivX…), the app switches to VLC by itself and remembers that choice for that file type. You don't have to do anything.
+
+**Preloading.** While you watch, the next video is prepared in the background, so swiping to it starts at once. Choose **Light** (first seconds only) or **Full** (the whole next video) under **Settings → Preloading**.
+
+## 6. Move, copy, rename and delete
+
+| Move to a recent folder | Browse to a folder | Delete |
+|---|---|---|
+| ![Move recent](screenshots/move-recent.png) | ![Move browse](screenshots/move-browse.png) | ![Delete](screenshots/delete.png) |
+
+You can tidy up from the player (one video) or from the gallery (selected videos).
+
+- **Move**: the sheet shows your recently used folders as one-tap buttons. Tap **Browse…** to pick any folder, or **New folder** to create one on the spot.
+- **Copy** works the same way and keeps the original.
+- **Rename** changes the file name; the thumbnail stays.
+- **Delete** moves the video to the NAS recycle bin (`#recycle`) when there is one, otherwise to an `.EasyNasTrash` folder in the same share. Nothing is erased for good unless you choose **Delete permanently** in Settings. Tick **Don't ask again** to skip the question until the app restarts.
+- After a move or delete in the player, the next video starts automatically (or choose **Stay** in Settings).
+- Large transfers run in the background with a progress notification, and a banner shows them in the app.
+
+## 7. New tab
+
+![New](screenshots/new-tab.png)
+
+**Recently added** lists videos that appeared on the NAS since earlier scans, newest first. Videos from the latest scan carry a **NEW** label.
+**Folders last updated** shows which folders got new files, and when.
+
+Tap a video to play it, or the folder icon to open its folder. The refresh button scans all folders now.
+
+## 8. Offline videos
+
+![Offline](screenshots/offline.png)
+
+Use **Download** in the player or for selected videos to keep a copy on the device. The Offline tab lists them and plays them without the NAS, for example on a trip.
+
+**Save to phone** is different: it copies the video to the phone's Movies or Downloads folder, so other apps can use it.
+
+## 9. Tablets
+
+![Tablet](screenshots/tablet.png)
+
+On a tablet (or a phone in landscape with enough room) the bottom bar becomes a side rail, and the Folders tab shows the folder list and the gallery side by side. The grid adds more columns as the screen gets wider.
+
+## 10. Settings
+
+| Groups | Player settings |
+|---|---|
+| ![Settings](screenshots/settings-groups.png) | ![Player settings](screenshots/settings-player.png) |
+
+Open Settings from the gear icon. Use **Find a setting** to search, and **Reset this group** to undo changes in a group.
+
+| Group | Highlights |
+|---|---|
+| Connections | Add, edit or remove NAS devices and their video folders |
+| Gallery | Show details under thumbnails, grid size, subfolders as tiles |
+| Preview | Long-press preview, animated thumbnails, scrub preview, preview length |
+| Player | End of video (play next, repeat, stop), resume where you left off, skip time, start with sound, fill screen, rotation, keep screen on |
+| Gestures | Swipe direction, edge taps, double-tap skip, brightness and volume swipe, maximum zoom |
+| Shuffle and random | Include subfolders, avoid recent repeats |
+| Preloading | Off / Light / Full, preload previous, videos ahead, size limit |
+| File actions | Confirm delete, recycle bin or permanent delete, what happens after a move, number of recent folders, save location |
+| Cache and indexing | Thumbnail cache limit, scan at start, idle background scan, background thumbnails (optionally only while charging), clear caches |
+| Privacy | App lock with fingerprint or PIN, hide saved videos from the phone gallery, blank app-switcher preview, hidden folders |
+| Appearance | Theme (dark, pure black, follow phone), accent colour, animations, language (English or Dutch) |
+| About and updates | Version, update check, GitHub access token, crash reports |
+
+## 11. Updates and crash reports
+
+| About and updates | After a crash |
+|---|---|
+| ![About](screenshots/about.png) | ![Crash report](screenshots/crash-report.png) |
+
+**Updates.** The app can look for a new version on GitHub once a day and install it for you. Because the download repository is private, it needs a read-only GitHub access token:
+
+1. On github.com open **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+2. Under **Repository access** pick *Only select repositories* → **EasyNasVideosViewer** (the download repository, not -source).
+3. Under **Permissions → Contents** choose **Read-only**. Nothing else is needed.
+4. Copy the token, then in the app open **Settings → About and updates → GitHub access token** and paste it. It is stored encrypted on the device.
+
+When a new version is found, a dialog shows what's new with an **Install** button. The first time, Android asks you to allow installs from this app. Without a token, use **Download manually** to open the release page in the browser.
+
+**Crash reports.** If the app closes unexpectedly, a report is saved on the device. At the next start the app asks whether you want to send it (by mail, chat or any app that shares text). It holds the app version, phone model and technical details, never logins or passwords. Nothing leaves the phone unless you send it. Old reports can be sent or deleted under **Settings → About and updates**.
+
+## 12. Troubleshooting
+
+The app explains connection problems in plain language with a suggested fix. The most common ones:
+
+| Message | What to do |
+|---|---|
+| NAS not found | Check that the phone is on the same Wi-Fi as the NAS, and that the NAS is awake. Try entering the IP address by hand. |
+| NAS found but WebDAV / SFTP is switched off | Switch the service on in the NAS control panel, or pick SMB. |
+| Wrong user name or password | Log in with the same account you use for the NAS web page. |
+| No permission for this folder | Give the NAS account read (and write, to move or delete) rights on the shared folder. |
+| A video shows its format (MPG, AVI…) instead of a thumbnail | The thumbnail is still being made; old formats go through VLC and take a few seconds each. If it stays, the file may be damaged. |
+| A video won't play | The app retries in VLC automatically. If both fail, the file may be damaged; try it on a computer. |

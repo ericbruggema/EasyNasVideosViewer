@@ -1,0 +1,145 @@
+# Changelog
+
+## v1.1.0: Thumbnails for old formats, in-app updates, crash reports and tests (2026-11-15)
+
+**Thumbnails**
+- Old formats that Android and Media3 can't read (MPEG-1 .mpg, and likely WMV, RealMedia, DivX) now get a thumbnail through VLC.
+- Thumbnails are made 4 at a time instead of 3.
+
+**Updates in the app**
+- Settings → About and updates: checks GitHub for a new version once a day and installs it.
+- The repository is private, so it needs a read-only GitHub access token; the user guide explains how to make one.
+
+**Crash reports**
+- If the app crashes, a report is saved on the device. At the next start you're asked whether to send it. Nothing is sent automatically.
+
+**Fixes**
+- Messages shown in Settings (such as "Cleared") now appear right away instead of after going back.
+
+**Behind the scenes**
+- 17 unit tests for sorting, filters, paths, error messages, version check and crash reports; the release script runs them before every build.
+
+Still untested on real NAS devices: SMB, Synology API, SFTP, DLNA.
+
+
+## v1.0.0: Phase 8: settings, privacy, tablet and Dutch (2026-11-15)
+
+Phase 8 of 8: finish. This is the complete app as planned.
+
+**You can test**
+- Settings (gear icon): eleven groups, each with a short explanation per item, a search box that finds any setting by name, and "Reset this group" at the bottom.
+- Connections: edit or remove a NAS, add one or rescan the network (opens the wizard).
+- Cache and indexing: cache limit, clear thumbnails, clear video cache, clear index, scan at start, idle scan, background thumbnails (optionally only while charging).
+- Privacy: app lock (fingerprint or PIN), hidden folders (long-press a folder to hide it; list in settings), hide saved videos from the phone gallery, blank app-switcher preview. All off by default.
+- Appearance: dark, pure black or follow phone; accent colour; animations; language (phone, English, Nederlands).
+- Tablet: side rail, folders on the left and gallery on the right; the pane button collapses the folders. The grid sizes itself to the pane.
+- Faster network scan (all ports checked in parallel).
+
+**Still to verify on your devices**
+- SMB, Synology API, SFTP and DLNA have not yet been tested against real NAS devices; WebDAV, the players, file actions and the UI were tested in the emulator with a test server.
+- MPEG-1 .mpg files play (VLC) but have no thumbnail.
+
+
+## v0.7.0: Phase 7: preloading, New tab and previews (2026-11-15)
+
+Phase 7 of 8: queue and library.
+
+**You can test**
+- Preloading: while a video plays, the next (and previous) video is prepared in the media cache. Light mode caches the first seconds; full mode caches the whole next video up to 500 MB. Works for both engines, also in shuffle and random (the next video is picked in advance).
+- Shuffle (gallery button, or toggle in the player) plays every video in scope once; Random (⋮ menu) jumps anywhere and avoids recent repeats. Scope is the selected folder (with subfolders, a setting) or everything.
+- Resume where you left off (setting), progress line on thumbnails.
+- New tab: recently added videos with a NEW badge for files since the previous scan, and when each folder last got new files.
+- Idle background scan every 15 minutes while the app is open (setting, off by default).
+- Long-press a thumbnail: starts multi-select and plays a muted preview in the tile.
+- Animated thumbnails and scrub preview (slide a finger sideways over a tile) as settings.
+- Thumbnails for the rest of an opened folder, and for the whole library in the background (optionally only while charging).
+
+
+## v0.6.0: Phase 6: more protocols and the wizard (2026-11-15)
+
+Phase 6 of 8: more protocols and the wizard.
+
+**You can test**
+- Wizard (first start, or Add NAS): scans the home network (Bonjour/mDNS names, DLNA discovery and a quick check of ports 445, 5000/5001, 22 and 5005/5006), lists devices by name with a brand icon, then: tap your NAS → log in → pick folders. The best protocol is picked in the order Synology API, SMB, WebDAV, SFTP, DLNA; you can switch it on the login step.
+- Manual entry stays under "Advanced".
+- New connections: Synology File Station API (with NAS-made thumbnails, and copy/move/delete done by the NAS), WebDAV, SFTP (Raspberry Pi; copy uses `cp` on the NAS), DLNA (read-only: file actions are hidden).
+- Several NAS devices show together in the gallery; filter per NAS in the ⋮ menu → Filters.
+
+**Not yet verified**
+- SMB, Synology, SFTP and DLNA have not been tested against real devices yet (only WebDAV was, with a test server). Please report what works on your Synology, Pi and TrueNAS.
+- Synology accounts with 2-step verification cannot log in through the API; use SMB for those.
+
+
+## v0.5.0: Phase 5: file actions (2026-11-15)
+
+Phase 5 of 8: file actions.
+
+**You can test**
+- Player: Move and Delete buttons in the bottom bar; Copy, Rename, Download, Save, Share and Open folder in the ⋮ menu.
+- Move opens a sheet with recent folders and favourites as one-tap chips, plus Browse and New folder. After a move the player goes to the next video (setting).
+- Delete asks for confirmation with "don't ask again until the app restarts"; files go to the NAS recycle bin (#recycle) or a .EasyNasTrash folder in the share.
+- Gallery: long-press to select, tap to add more; the bar offers Move, Delete, Select all, and a menu with Copy, Rename (one video), Download, Save and Share.
+- Offline tab: downloaded videos play without the NAS; remove a download with the bin icon.
+- Save puts a copy in Movies/EasyNasVideosViewer (or Downloads), visible to other apps.
+- Moves between two NAS devices copy then delete, with a progress bar.
+- Folder quick-switch button in the player: play a favourite or recent folder without leaving the player.
+
+
+## v0.4.0: Phase 4: VLC engine for old formats (2026-11-15)
+
+Phase 4 of 8: old formats.
+
+**You can test**
+- AVI, MPEG, MPG, 3GP and other formats play. Each video starts in Media3; if the format or codec fails, the app switches to the VLC engine at the same position and remembers that choice for the file type. The engine in use is shown under the file name.
+- VLC reads NAS files through a small web server inside the app that listens only on the phone itself (seeking works).
+- Thumbnails for AVI and other containers Android cannot read are now made with Media3's frame extractor.
+
+**Known limit**
+- MPEG-1 system streams (.mpg from older cameras) play fine in VLC but get no thumbnail yet; they show an "MPG" label.
+
+Also included early: the WebDAV connection (phase 6 work), used to test with sample videos.
+
+
+## v0.3.0: Phase 3: player with gestures and zoom (2026-11-15)
+
+Phase 3 of 8: player.
+
+**You can test**
+- Tap a thumbnail to play it full screen (Media3, streamed straight from SMB with seeking).
+- Swipe left/right (or tap the screen edges) for next and previous.
+- Double-tap left or right to skip back or forward (10 s by default).
+- Swipe up/down on the left half for brightness, on the right half for volume.
+- Pinch to zoom into part of the picture and drag to pan; zoom resets on the next video.
+- Bottom bar: seek bar, sound on/off, end-of-video mode (next, repeat, stop), shuffle, rotation lock.
+- Watched position is saved; thumbnails show a progress line.
+
+AVI, MPEG and other old formats need the VLC engine, which arrives in phase 4.
+
+
+## v0.2.0: Phase 2: gallery and thumbnails (2026-11-15)
+
+Phase 2 of 8: gallery.
+
+**You can test**
+- Gallery tab: thumbnail grid of the selected folder, or of everything found when no folder is selected.
+- Thumbnails are made on the phone from the video and stay cached (a format label shows until one is ready).
+- Pinch the grid with two fingers to change the number of columns.
+- Switch between thumbnails only and thumbnails with details (⋮ menu).
+- Subfolders as tiles at the top, breadcrumb under the title, sort pull-down, search popup, filters (format, size, NAS).
+- Long-press a thumbnail to start multi-select (actions arrive in phase 5).
+- Tablet: folders on the left, gallery on the right; the side-pane button collapses the folders.
+
+
+## v0.1.0: Phase 1: foundation, SMB and folder index (2026-11-15)
+
+Phase 1 of 8: foundation.
+
+**You can test**
+- Add your NAS by manual entry (SMB): Settings gear → Add NAS, or the welcome screen.
+- Pick video folders (shares are listed automatically), then save. A scan starts in the background.
+- Folders tab: browse with the breadcrumb, pin favourites (star), recent folders, tree view switch, hide a folder (long-press), new folder, reload.
+- Optional: app lock and blank app-switcher preview already work once settings arrive (phase 8).
+
+Gallery, player, file actions and the other protocols follow in the next phases.
+
+
