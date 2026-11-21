@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.1.2: Better NAS discovery and typing the address (2026-11-21)
+
+**Finding your NAS**
+- The network scan now looks at every Wi-Fi and Ethernet network the phone is on, also while a VPN or mobile data is active. Before, it only scanned the network Android called "active", which could be the wrong one.
+- Each address gets more time to answer (0.7 s instead of 0.3 s, and fewer at once), so a NAS on Wi-Fi or one that is waking up isn't missed.
+- New: type the NAS address (for example 192.168.1.20) right on the scan screen and tap Connect. The app checks which connection types it offers and goes on to the login.
+- When nothing is found, the screen now says which network was scanned.
+
 ## v1.1.1: Download repository for APKs and docs (2026-11-15)
 
 - APK downloads and the user guide now have their own repository: EasyNasVideosViewer (this one holds no source code).

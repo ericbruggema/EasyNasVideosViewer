@@ -43,7 +43,9 @@ On first start the app scans your home network. It finds NAS devices by name (Sy
 
 ### Add a NAS by hand
 
-If the scan doesn't find your NAS (another subnet, a VPN, or a NAS that sleeps), tap **Advanced: enter address manually**.
+If the scan doesn't find your NAS (another subnet, a VPN, or a NAS that sleeps), type its address in the box at the bottom of the scan screen (for example `192.168.1.20`) and tap **Connect**. The app checks which connection types the NAS offers and goes on to the login. You find the address in your NAS app (Synology Assistant, Qfinder) or in your router's list of devices.
+
+For full control over protocol, port and path, tap **Advanced: all connection settings**.
 
 ![Add NAS manually](screenshots/add-nas.png)
 
@@ -207,7 +209,8 @@ The app explains connection problems in plain language with a suggested fix. The
 
 | Message | What to do |
 |---|---|
-| NAS not found | Check that the phone is on the same Wi-Fi as the NAS, and that the NAS is awake. Try entering the IP address by hand. |
+| NAS not found | Check that the phone is on the same Wi-Fi as the NAS (not only mobile data), and that the NAS is awake. Type the NAS address in the box on the scan screen. |
+| Nothing answers at this address | Check the address, and that SMB (or WebDAV/SSH) is switched on in the NAS settings. |
 | NAS found but WebDAV / SFTP is switched off | Switch the service on in the NAS control panel, or pick SMB. |
 | Wrong user name or password | Log in with the same account you use for the NAS web page. |
 | No permission for this folder | Give the NAS account read (and write, to move or delete) rights on the shared folder. |
