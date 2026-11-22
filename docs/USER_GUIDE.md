@@ -30,7 +30,7 @@ Updates install over the old version and keep your NAS devices, thumbnails and s
 
 ## 2. Connect a NAS
 
-On first start the app scans your home network. It finds NAS devices by name (Synology, QNAP and others), and checks the usual ports for SMB, the Synology API, WebDAV and SFTP.
+On first start the app scans your home network: every Wi-Fi or Ethernet network the phone is on (including wider home networks up to 1,022 addresses), plus Bonjour/mDNS announcements, the way most NAS apps find a NAS. The progress bar shows how far it is; a scan takes 5 to 20 seconds. It finds NAS devices by name (Synology, QNAP and others), and checks the usual ports for SMB, the Synology API, WebDAV and SFTP.
 
 | Scanning finds your NAS | Log in | Pick video folders |
 |---|---|---|
@@ -44,6 +44,8 @@ On first start the app scans your home network. It finds NAS devices by name (Sy
 ### Add a NAS by hand
 
 If the scan doesn't find your NAS (another subnet, a VPN, or a NAS that sleeps), type its address in the box at the bottom of the scan screen (for example `192.168.1.20`) and tap **Connect**. The app checks which connection types the NAS offers and goes on to the login. You find the address in your NAS app (Synology Assistant, Qfinder) or in your router's list of devices.
+
+![Type the address](screenshots/type-address.png)
 
 For full control over protocol, port and path, tap **Advanced: all connection settings**.
 

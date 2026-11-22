@@ -30,7 +30,7 @@ Downloads and documentation for EasyNasVideosViewer, a native Android app for ph
 - Recent folders as one-tap move targets; create folders on the spot.
 - Delete goes to the NAS recycle bin (or an app trash folder) and isn't permanent.
 
-**Connections:** SMB 2/3, the Synology File Station API, WebDAV, SFTP and DLNA (read-only). It finds NAS devices on your network automatically, and you can use several at once.
+**Connections:** SMB 2/3, the Synology File Station API, WebDAV, SFTP and DLNA (read-only). It finds NAS devices on your network automatically (address scan plus Bonjour/mDNS), or you type the address. You can use several NAS devices at once.
 
 **Also:** in-app updates from GitHub releases, local crash reports you can choose to send, English and Dutch, dark or pure black theme, app lock with fingerprint, a two-pane tablet layout. It needs Android 8.0 or newer.
 
@@ -56,7 +56,7 @@ Downloads and documentation for EasyNasVideosViewer, a native Android app for ph
 
 1. On your device, download the APK from [Releases](https://github.com/ericbruggema/EasyNasVideosViewer/releases/latest).
 2. Open it and allow installs from that app when Android asks.
-3. Start the app. It scans your network; tap your NAS and log in.
+3. Start the app. It scans your network; tap your NAS and log in. Not in the list? Type the NAS address (for example `192.168.1.20`) in the box at the bottom and tap **Connect**.
 
 See the [user guide](docs/USER_GUIDE.md) for every screen and setting.
 

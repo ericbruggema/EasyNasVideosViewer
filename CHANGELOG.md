@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.3: NAS search: whole home network and Bonjour (2026-11-22)
+
+**Finding your NAS** (same method as NasVideoManager for Android, where it works)
+- Scans the real size of your home network. Many routers use a wider network than 254 addresses (for example a /22); then the NAS can sit in another block (192.168.2.x while the phone is on 192.168.0.x). Before, the app only scanned the phone's own block.
+- Listens for Bonjour/mDNS announcements during the whole scan, the way most NAS apps find a NAS.
+- Each address gets 1.2 seconds to answer, so a NAS on Wi-Fi or one waking up isn't missed.
+- The progress bar now shows how far the scan is.
+- On Android 17 the app asks for the new "local network" permission before scanning.
+
+The box to type the NAS address stays on the scan screen.
+
 ## v1.1.2: Better NAS discovery and typing the address (2026-11-21)
 
 **Finding your NAS**
