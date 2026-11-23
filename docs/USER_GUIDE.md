@@ -185,9 +185,15 @@ On a tablet (or a phone in landscape with enough room) the bottom bar becomes a 
 |---|---|
 | ![Settings](screenshots/settings-groups.png) | ![Player settings](screenshots/settings-player.png) |
 
-| Appearance | Gallery |
+| Appearance | Gallery | Gestures |
+|---|---|---|
+| ![Appearance](screenshots/settings-appearance.png) | ![Gallery settings](screenshots/settings-gallery.png) | ![Gestures](screenshots/settings-gestures.png) |
+
+**See before you choose.** Appearance, Gallery, Player and Gestures start with a small example that changes as soon as you change a setting: a miniature of the app, a few gallery tiles, the player buttons, or a map of where to swipe and tap. When you pick a choice, every option has a short explanation, and theme, accent colour, icon style, text size and tile corners also show a sample next to each option.
+
+| Choosing an icon style | Choosing a text size |
 |---|---|
-| ![Appearance](screenshots/settings-appearance.png) | ![Gallery settings](screenshots/settings-gallery.png) |
+| ![Icon styles](screenshots/choice-icons.png) | ![Text sizes](screenshots/choice-text.png) |
 
 Light theme, outlined icons, orange accent, tab labels and rounded tiles:
 

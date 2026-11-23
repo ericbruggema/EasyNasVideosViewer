@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.4.0: Examples in Settings (2026-11-23)
+
+**See what a setting does before you pick it**
+- Appearance, Gallery, Player and Gestures start with a live example: a miniature of the app, gallery tiles, the player buttons, or a map of where to swipe and tap. It changes as soon as you change a setting.
+- Every choice now has a short explanation (for example what Light and Full preloading do, or what holding a tile does).
+- Theme, accent colour, icon style, text size and tile corners show a sample next to each option, and the current theme, colour and tile shape also show in the settings list.
+
 ## v1.3.0: Themes, icon styles and many new options (2026-11-23)
 
 **Make it yours (Settings)**

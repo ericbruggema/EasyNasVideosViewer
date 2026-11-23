@@ -34,7 +34,7 @@ Downloads and documentation for EasyNasVideosViewer, a native Android app for ph
 
 **Connections:** SMB 2/3, the Synology File Station API, WebDAV, SFTP and DLNA (read-only). It finds NAS devices on your network automatically (address scan plus Bonjour/mDNS), or you type the address. Hidden shares (`video$`) and hidden folders can be added by name. You can use several NAS devices at once.
 
-**Make it yours:** dark, pure black or light theme, 9 accent colours or your wallpaper's colours, five icon styles, text size, rounded or square tiles, and switches for almost every feature.
+**Make it yours:** dark, pure black or light theme, 9 accent colours or your wallpaper's colours, five icon styles, text size, rounded or square tiles, and switches for almost every feature. Settings show a live example and a sample next to each choice, so you see what you get before you pick it.
 
 **Also:** in-app updates from GitHub releases, local crash reports you can choose to send, English and Dutch, app lock with fingerprint, a two-pane tablet layout. It needs Android 8.0 or newer.
 
@@ -100,9 +100,9 @@ Every setting has a short explanation, and each group can be reset on its own.
 |---|---|---|---|
 | ![](docs/screenshots/settings-files.png) | ![](docs/screenshots/settings-cache.png) | ![](docs/screenshots/settings-privacy.png) | ![](docs/screenshots/settings-about.png) |
 
-| Appearance |
-|---|
-| ![](docs/screenshots/settings-appearance.png) |
+| Appearance | Theme | Accent colour | Icon style |
+|---|---|---|---|
+| ![](docs/screenshots/settings-appearance.png) | ![](docs/screenshots/choice-theme.png) | ![](docs/screenshots/choice-accent.png) | ![](docs/screenshots/choice-icons.png) |
 
 ## Install
 
