@@ -34,7 +34,9 @@ Downloads and documentation for EasyNasVideosViewer, a native Android app for ph
 
 **Connections:** SMB 2/3, the Synology File Station API, WebDAV, SFTP and DLNA (read-only). It finds NAS devices on your network automatically (address scan plus Bonjour/mDNS), or you type the address. Hidden shares (`video$`) and hidden folders can be added by name. You can use several NAS devices at once.
 
-**Also:** in-app updates from GitHub releases, local crash reports you can choose to send, English and Dutch, dark or pure black theme, app lock with fingerprint, a two-pane tablet layout. It needs Android 8.0 or newer.
+**Make it yours:** dark, pure black or light theme, 9 accent colours or your wallpaper's colours, five icon styles, text size, rounded or square tiles, and switches for almost every feature.
+
+**Also:** in-app updates from GitHub releases, local crash reports you can choose to send, English and Dutch, app lock with fingerprint, a two-pane tablet layout. It needs Android 8.0 or newer.
 
 ## Screenshots
 

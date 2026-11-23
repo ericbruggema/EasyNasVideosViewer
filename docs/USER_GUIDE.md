@@ -85,7 +85,7 @@ The Gallery shows every video from all your folders as a grid of thumbnails. Thu
 
 ### File name and info
 
-Each tile shows the file name (without extension) at the bottom. **Keep your finger on a tile** and a card shows the full name, folder, format, length, size and dates; it closes when you lift your finger. Holding also selects the video (see below).
+Each tile shows the file name (without extension) at the bottom. **Keep your finger on a tile** and a card shows the full name, folder, format, length, size and dates; it closes when you lift your finger. Holding also selects the video (see below). Under **Settings → Gallery → Holding a tile** you choose: info and select, only info, or only select. With "only info", start selecting from the **⋮ → Select videos** menu.
 
 ![Info while holding](screenshots/hold-info.png)
 
@@ -185,21 +185,29 @@ On a tablet (or a phone in landscape with enough room) the bottom bar becomes a 
 |---|---|
 | ![Settings](screenshots/settings-groups.png) | ![Player settings](screenshots/settings-player.png) |
 
+| Appearance | Gallery |
+|---|---|
+| ![Appearance](screenshots/settings-appearance.png) | ![Gallery settings](screenshots/settings-gallery.png) |
+
+Light theme, outlined icons, orange accent, tab labels and rounded tiles:
+
+![Light theme](screenshots/gallery-light.png)
+
 Open Settings from the gear icon. Use **Find a setting** to search, and **Reset this group** to undo changes in a group.
 
 | Group | Highlights |
 |---|---|
 | Connections | Add, edit or remove NAS devices and their video folders |
-| Gallery | Show details under thumbnails, grid size, subfolders as tiles |
+| Gallery | File names and length on tiles, what holding a tile does (info and select, only info, only select), square or rounded tiles, details under thumbnails, grid size, subfolders as tiles |
 | Preview | Long-press preview, animated thumbnails, scrub preview, preview length |
-| Player | End of video (play next, repeat, stop), resume where you left off, skip time, start with sound, fill screen, rotation, keep screen on, pause when something covers the player |
+| Player | End of video (play next, repeat, stop), resume where you left off, skip time, start with sound, fill screen, rotation, keep screen on, pause when something covers the player, show or hide the play-again and details buttons, how long the controls stay visible |
 | Gestures | Swipe direction, edge taps, double-tap skip, brightness and volume swipe, maximum zoom |
 | Shuffle and random | Include subfolders, avoid recent repeats |
 | Preloading | Off / Light / Full, preload previous, videos ahead, size limit |
 | File actions | Confirm delete, recycle bin or permanent delete, what happens after a move, number of recent folders, save location |
 | Cache and indexing | Thumbnail cache limit, scan at start, idle background scan, background thumbnails (optionally only while charging), clear caches |
 | Privacy | App lock with fingerprint or PIN, hide saved videos from the phone gallery, blank app-switcher preview, hidden folders |
-| Appearance | Theme (dark, pure black, follow phone), accent colour, animations, language (English or Dutch) |
+| Appearance | Theme (dark, pure black, light, follow phone), accent colour (9 colours, or taken from your wallpaper on Android 12+), icon style (filled, outlined, rounded, sharp, two-tone), text size, labels under the tab icons, animations, language (English or Dutch) |
 | About and updates | Version, update check, GitHub access token, crash reports |
 
 ## 11. Updates and crash reports

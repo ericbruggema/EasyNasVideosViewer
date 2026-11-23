@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.3.0: Themes, icon styles and many new options (2026-11-23)
+
+**Make it yours (Settings)**
+- Appearance
+  - Light theme, next to dark, pure black and follow phone.
+  - 9 accent colours, or the colours of your wallpaper (Android 12+).
+  - Icon style for all menus and buttons: filled, outlined, rounded, sharp or two-tone.
+  - Text size: small, normal, large, very large.
+  - Labels under the tab icons.
+- Gallery
+  - File names on tiles on/off, length on tiles on/off.
+  - Holding a tile: show info and select, only info, or only select. With "only info" you start selecting from ⋮ → Select videos.
+  - Square or rounded tiles.
+- Player
+  - Play-again button on/off, details button on/off.
+  - How long the controls stay visible (2–15 s).
+
 ## v1.2.0: Hidden shares, file names and details, replay, pause when covered (2026-11-23)
 
 **Hidden shares and folders**
