@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.5.0: Profiles and an example that stays in view (2026-11-23)
+
+**Profiles**
+- Switch in one tap between sets of settings: the round letter at the top of the Gallery, holding the Gallery tab, or a launcher shortcut ("Open as Kids").
+- Each profile has its own look, gallery, player and gesture settings, its own visible folders, which file actions are allowed (move, delete, rename, save), and an optional PIN to leave it.
+- Manage them in Settings → Profiles.
+
+**The example stays in view**
+- On Appearance, Gallery, Player and Gestures the example stays at the top while you scroll; it shrinks to half size, a tap makes it big again, the arrow folds it away.
+- Choices open in a panel at the bottom: every tap applies at once and you see it in the example. The part that changed lights up briefly.
+- Landscape and tablets show the example and the options side by side. Options that change the example come first.
+
+**Fixed**
+- The details card of a tile could stay on screen after holding a tile selected it.
+
 ## v1.4.0: Examples in Settings (2026-11-23)
 
 **See what a setting does before you pick it**

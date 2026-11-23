@@ -14,9 +14,9 @@ All screenshots are from a phone running the app against a test NAS.
 7. [New tab](#7-new-tab)
 8. [Offline videos](#8-offline-videos)
 9. [Tablets](#9-tablets)
-10. [Settings](#10-settings)
-11. [Updates and crash reports](#11-updates-and-crash-reports)
-12. [Troubleshooting](#12-troubleshooting)
+10. [Settings](#10-settings) · [Profiles](#11-profiles)
+11. [Updates and crash reports](#12-updates-and-crash-reports)
+12. [Troubleshooting](#13-troubleshooting)
 
 ---
 
@@ -189,7 +189,7 @@ On a tablet (or a phone in landscape with enough room) the bottom bar becomes a 
 |---|---|---|
 | ![Appearance](screenshots/settings-appearance.png) | ![Gallery settings](screenshots/settings-gallery.png) | ![Gestures](screenshots/settings-gestures.png) |
 
-**See before you choose.** Appearance, Gallery, Player and Gestures start with a small example that changes as soon as you change a setting: a miniature of the app, a few gallery tiles, the player buttons, or a map of where to swipe and tap. When you pick a choice, every option has a short explanation, and theme, accent colour, icon style, text size and tile corners also show a sample next to each option.
+**See before you choose.** Appearance, Gallery, Player and Gestures start with a small example that stays at the top while you scroll the options (it shrinks to half size, tap it to make it big again, or fold it away with the arrow). It changes as soon as you change a setting, and the part that changed lights up briefly: a miniature of the app, a few gallery tiles, the player buttons, or a map of where to swipe and tap. Choices open in a panel at the bottom, so the example stays in view: every tap applies at once, and **Done** closes the panel. Every option has a short explanation, and theme, accent colour, icon style, text size and tile corners also show a sample next to each option.
 
 | Choosing an icon style | Choosing a text size |
 |---|---|
@@ -216,7 +216,30 @@ Open Settings from the gear icon. Use **Find a setting** to search, and **Reset 
 | Appearance | Theme (dark, pure black, light, follow phone), accent colour (9 colours, or taken from your wallpaper on Android 12+), icon style (filled, outlined, rounded, sharp, two-tone), text size, labels under the tab icons, animations, language (English or Dutch) |
 | About and updates | Version, update check, GitHub access token, crash reports |
 
-## 11. Updates and crash reports
+## 11. Profiles
+
+A profile is a set of settings with its own name, colour and letter, for example **Me**, **Tidy up**, **Couch** or **Kids**. Switching takes one tap and needs no restart.
+
+| Switch | Your profiles | Edit a profile | Kids profile |
+|---|---|---|---|
+| ![Switch profile](screenshots/profile-switch.png) | ![Profiles](screenshots/profiles.png) | ![Edit profile](screenshots/profile-edit.png) | ![Kids](screenshots/profile-kids.png) |
+
+**Make one:** Settings → **Profiles** (or ⋮ → Profiles in the Gallery) → **Add profile**. Give it a name, a colour and optionally a letter or emoji, and choose *Copy current settings* or *Start from defaults*. **Save current settings as new profile** does it in one go.
+
+**Per profile:**
+- All gallery, preview, player, gesture, shuffle, preloading, file and appearance settings.
+- **Visible folders:** tick NAS devices or folders; videos elsewhere are hidden in Gallery, Folders, New, shuffle and random.
+- **Allowed file actions:** move and copy, delete, rename, and save/download/share can each be switched off. Their buttons disappear.
+- **PIN:** asked when someone switches away from this profile. Handy for a kids profile.
+
+Connections, cache, updates, app lock and hiding from the phone gallery are shared by all profiles.
+
+**Switch:**
+- Tap the round letter at the top of the Gallery (shown once you have two profiles) and pick a profile.
+- Or hold the Gallery tab.
+- Or hold the app icon on your home screen and pick **Open as …**. Drag one of those to the home screen to get an icon per profile.
+
+## 12. Updates and crash reports
 
 | About and updates | After a crash |
 |---|---|
@@ -233,7 +256,7 @@ When a new version is found, a dialog shows what's new with an **Install** butto
 
 **Crash reports.** If the app closes unexpectedly, a report is saved on the device. At the next start the app asks whether you want to send it (by mail, chat or any app that shares text). It holds the app version, phone model and technical details, never logins or passwords. Nothing leaves the phone unless you send it. Old reports can be sent or deleted under **Settings → About and updates**.
 
-## 12. Troubleshooting
+## 13. Troubleshooting
 
 The app explains connection problems in plain language with a suggested fix. The most common ones:
 

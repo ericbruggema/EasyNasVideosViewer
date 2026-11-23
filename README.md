@@ -34,7 +34,9 @@ Downloads and documentation for EasyNasVideosViewer, a native Android app for ph
 
 **Connections:** SMB 2/3, the Synology File Station API, WebDAV, SFTP and DLNA (read-only). It finds NAS devices on your network automatically (address scan plus Bonjour/mDNS), or you type the address. Hidden shares (`video$`) and hidden folders can be added by name. You can use several NAS devices at once.
 
-**Make it yours:** dark, pure black or light theme, 9 accent colours or your wallpaper's colours, five icon styles, text size, rounded or square tiles, and switches for almost every feature. Settings show a live example and a sample next to each choice, so you see what you get before you pick it.
+**Profiles:** switch in one tap between sets of settings, each with its own look, visible folders, allowed file actions and an optional PIN (for example a kids profile). Launcher shortcuts open the app in a profile.
+
+**Make it yours:** dark, pure black or light theme, 9 accent colours or your wallpaper's colours, five icon styles, text size, rounded or square tiles, and switches for almost every feature. Settings show a live example that stays in view while you change options, and a sample next to each choice.
 
 **Also:** in-app updates from GitHub releases, local crash reports you can choose to send, English and Dutch, app lock with fingerprint, a two-pane tablet layout. It needs Android 8.0 or newer.
 
@@ -84,9 +86,17 @@ Theme, accent colour, icon style, text size, tile corners and tab labels are all
 |---|---|---|---|
 | ![](docs/screenshots/style-yellow-gallery.png) | ![](docs/screenshots/style-yellow-player.png) | ![](docs/screenshots/gallery-light.png) | ![](docs/screenshots/gallery-grid.png) |
 
+### Profiles
+
+| Switch profile | Your profiles | Edit a profile | Kids profile |
+|---|---|---|---|
+| ![](docs/screenshots/profile-switch.png) | ![](docs/screenshots/profiles.png) | ![](docs/screenshots/profile-edit.png) | ![](docs/screenshots/profile-kids.png) |
+
 ### Settings
 
-Every setting has a short explanation, and each group can be reset on its own.
+Every setting has a short explanation, and each group can be reset on its own. The example stays at the top while you change options in a panel below it:
+
+<img src="docs/screenshots/settings-sticky.png" width="24%" alt="Example stays in view">
 
 | All groups | Connections | Gallery | Preview |
 |---|---|---|---|
