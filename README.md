@@ -48,13 +48,61 @@ Downloads and documentation for EasyNasVideosViewer, a native Android app for ph
 |---|---|---|---|
 | ![](docs/screenshots/player-controls.png) | ![](docs/screenshots/player-vlc.png) | ![](docs/screenshots/move-browse.png) | ![](docs/screenshots/delete.png) |
 
-| Find your NAS | Log in | New | Settings |
+| Preview in tile | Hold for info | Player details | Gallery menu |
 |---|---|---|---|
-| ![](docs/screenshots/wizard-found.png) | ![](docs/screenshots/wizard-login.png) | ![](docs/screenshots/new-tab.png) | ![](docs/screenshots/settings-groups.png) |
+| ![](docs/screenshots/preview.png) | ![](docs/screenshots/hold-info.png) | ![](docs/screenshots/player-details.png) | ![](docs/screenshots/gallery-menu.png) |
+
+| Folders | Browse a NAS | New | Offline |
+|---|---|---|---|
+| ![](docs/screenshots/folders.png) | ![](docs/screenshots/browse.png) | ![](docs/screenshots/new-tab.png) | ![](docs/screenshots/offline.png) |
+
+| Find your NAS | Type an address | Log in | Pick folders |
+|---|---|---|---|
+| ![](docs/screenshots/wizard-found.png) | ![](docs/screenshots/type-address.png) | ![](docs/screenshots/wizard-login.png) | ![](docs/screenshots/pick-folders.png) |
+
+| Add a NAS by hand | Hidden share or folder | Move to a recent folder | Crash report |
+|---|---|---|---|
+| ![](docs/screenshots/add-nas.png) | ![](docs/screenshots/hidden-folder.png) | ![](docs/screenshots/move-recent.png) | ![](docs/screenshots/crash-report.png) |
 
 **Tablet**
 
 ![Tablet](docs/screenshots/tablet.png)
+
+### Styles
+
+Theme, accent colour, icon style, text size, tile corners and tab labels are all in **Settings → Appearance** and **Settings → Gallery**. A few combinations:
+
+| Pure black, green, sharp icons, tab labels | | |
+|---|---|---|
+| ![](docs/screenshots/style-black-gallery.png) | ![](docs/screenshots/style-black-folders.png) | ![](docs/screenshots/style-black-settings.png) |
+
+| Light, pink, outlined icons, rounded tiles | | Dark, purple, rounded icons, large text | |
+|---|---|---|---|
+| ![](docs/screenshots/style-light-gallery.png) | ![](docs/screenshots/style-light-settings.png) | ![](docs/screenshots/style-purple-gallery.png) | ![](docs/screenshots/style-purple-settings.png) |
+
+| Dark, yellow, two-tone icons | | Light, orange (default icons) | Dark, blue (default) |
+|---|---|---|---|
+| ![](docs/screenshots/style-yellow-gallery.png) | ![](docs/screenshots/style-yellow-player.png) | ![](docs/screenshots/gallery-light.png) | ![](docs/screenshots/gallery-grid.png) |
+
+### Settings
+
+Every setting has a short explanation, and each group can be reset on its own.
+
+| All groups | Connections | Gallery | Preview |
+|---|---|---|---|
+| ![](docs/screenshots/settings-groups.png) | ![](docs/screenshots/settings-connections.png) | ![](docs/screenshots/settings-gallery.png) | ![](docs/screenshots/settings-preview.png) |
+
+| Player | Gestures | Shuffle and random | Preloading |
+|---|---|---|---|
+| ![](docs/screenshots/settings-player.png) | ![](docs/screenshots/settings-gestures.png) | ![](docs/screenshots/settings-shuffle.png) | ![](docs/screenshots/settings-preload.png) |
+
+| File actions | Cache and indexing | Privacy | About and updates |
+|---|---|---|---|
+| ![](docs/screenshots/settings-files.png) | ![](docs/screenshots/settings-cache.png) | ![](docs/screenshots/settings-privacy.png) | ![](docs/screenshots/settings-about.png) |
+
+| Appearance |
+|---|
+| ![](docs/screenshots/settings-appearance.png) |
 
 ## Install
 
