@@ -41,6 +41,10 @@ On first start the app scans your home network: every Wi-Fi or Ethernet network 
 3. Enter your NAS user name and password, or tick **Log in as guest**. The password is stored encrypted on the device.
 4. Pick the folders that hold your videos, or leave it at **Whole NAS**. Tick folders to include them; tap the arrow to open a folder.
 
+**Hidden shares and folders.** A NAS doesn't list hidden shares (names ending in `$`, such as `video$`) or hidden folders (names starting with `.`). Tap **Hidden share or folder by name** and type the exact name, for example `video$` or `video$/Family`. The app checks that it exists and you have access, then ticks it. Ticked hidden folders stay listed at the top so you can untick them.
+
+![Hidden folder](screenshots/hidden-folder.png)
+
 ### Add a NAS by hand
 
 If the scan doesn't find your NAS (another subnet, a VPN, or a NAS that sleeps), type its address in the box at the bottom of the scan screen (for example `192.168.1.20`) and tap **Connect**. The app checks which connection types the NAS offers and goes on to the login. You find the address in your NAS app (Synology Assistant, Qfinder) or in your router's list of devices.
@@ -78,6 +82,12 @@ The Gallery shows every video from all your folders as a grid of thumbnails. Thu
 - **Filters**: by format (modern formats or older ones like AVI and MPEG), by size, and by NAS.
 - Videos without a thumbnail yet show their format (MP4, AVI…). Thumbnails fill in as they are made.
 - The bottom bar hides while you scroll down, and comes back when you scroll up.
+
+### File name and info
+
+Each tile shows the file name (without extension) at the bottom. **Keep your finger on a tile** and a card shows the full name, folder, format, length, size and dates; it closes when you lift your finger. Holding also selects the video (see below).
+
+![Info while holding](screenshots/hold-info.png)
 
 ### Select several videos
 
@@ -120,7 +130,11 @@ The player opens full screen. Tap once to show or hide the controls.
 | Swipe up / down on the right half | Volume |
 | Pinch | Zoom up to 8× (adjustable to 20×); drag to pan |
 
-The bottom bar has sound on/off, repeat, shuffle and screen rotation lock, plus **Move** and **Delete** for the video you are watching.
+The bottom bar has sound on/off, repeat, shuffle, screen rotation lock and **play again from the start**, plus **Move** and **Delete** for the video you are watching. The **ⓘ** button at the top shows the details: folder, format, length, picture size, playback engine, file size, dates and how far you watched.
+
+![Player details](screenshots/player-details.png)
+
+**Pause when covered.** When another app, a call or the notification panel covers the player, the video pauses, and it plays on when the player is back in front. Leaving the app pauses it until you press play. Switch this off under **Settings → Player → Pause when something covers the player**.
 The title bar shows the position in the queue (for example 12 / 16) and which engine plays it.
 
 **Two playback engines.** Modern files (MP4, MKV, WebM, MOV) play in the fast built-in Media3 engine. When a file uses an older format or codec (AVI, MPEG, WMV, 3GP, DivX…), the app switches to VLC by itself and remembers that choice for that file type. You don't have to do anything.
@@ -178,7 +192,7 @@ Open Settings from the gear icon. Use **Find a setting** to search, and **Reset 
 | Connections | Add, edit or remove NAS devices and their video folders |
 | Gallery | Show details under thumbnails, grid size, subfolders as tiles |
 | Preview | Long-press preview, animated thumbnails, scrub preview, preview length |
-| Player | End of video (play next, repeat, stop), resume where you left off, skip time, start with sound, fill screen, rotation, keep screen on |
+| Player | End of video (play next, repeat, stop), resume where you left off, skip time, start with sound, fill screen, rotation, keep screen on, pause when something covers the player |
 | Gestures | Swipe direction, edge taps, double-tap skip, brightness and volume swipe, maximum zoom |
 | Shuffle and random | Include subfolders, avoid recent repeats |
 | Preloading | Off / Light / Full, preload previous, videos ahead, size limit |

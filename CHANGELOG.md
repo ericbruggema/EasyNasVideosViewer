@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.2.0: Hidden shares, file names and details, replay, pause when covered (2026-11-23)
+
+**Hidden shares and folders**
+- In the folder picker: "Hidden share or folder by name". Type for example `video$` or `video$/Family`; the app checks it and ticks it.
+
+**Gallery**
+- Every tile shows the file name.
+- Keep a finger on a tile to see its details: full name, folder, format, length, size and dates.
+
+**Player**
+- New details button (ⓘ, top right): folder, format, length, picture size, engine, size, dates, how far you watched.
+- New "play again from the start" button.
+- After a swipe the next video no longer opens small and then jumps to full size: the player starts with the thumbnail's shape and shows the picture once it is ready.
+- Pauses when another app, a call or the notification panel covers the player, and plays on when it is back in front. Leaving the app pauses until you press play. Setting: Player → Pause when something covers the player.
+
 ## v1.1.3: NAS search: whole home network and Bonjour (2026-11-22)
 
 **Finding your NAS** (same method as NasVideoManager for Android, where it works)

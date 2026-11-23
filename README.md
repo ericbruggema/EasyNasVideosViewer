@@ -17,11 +17,13 @@ Downloads and documentation for EasyNasVideosViewer, a native Android app for ph
 - Thumbnail gallery of all your videos, cached so it opens instantly; pinch to resize the grid.
 - Search, sort and filters (format, size, NAS); Folders tab with favourites, recent folders and a tree view.
 - A New tab shows what was added to the NAS and which folders changed.
+- File names on every tile; keep a finger on a tile to see its details (folder, length, size, dates).
 - Long-press preview plays a muted clip inside the tile.
 
 **Watch comfortably**
 - Full-screen player: swipe for next or previous, double-tap to skip, brightness and volume swipes, pinch-zoom up to 20×.
-- Shuffle, random and repeat; resume where you left off.
+- Shuffle, random, repeat and play again from the start; resume where you left off; a details button.
+- Pauses when another app, a call or the notification panel covers the player.
 - Two engines: Media3 for modern files, VLC fallback for AVI, MPEG, WMV, 3GP and older codecs, switched automatically.
 - Preloads the next video so swiping starts at once.
 
@@ -30,7 +32,7 @@ Downloads and documentation for EasyNasVideosViewer, a native Android app for ph
 - Recent folders as one-tap move targets; create folders on the spot.
 - Delete goes to the NAS recycle bin (or an app trash folder) and isn't permanent.
 
-**Connections:** SMB 2/3, the Synology File Station API, WebDAV, SFTP and DLNA (read-only). It finds NAS devices on your network automatically (address scan plus Bonjour/mDNS), or you type the address. You can use several NAS devices at once.
+**Connections:** SMB 2/3, the Synology File Station API, WebDAV, SFTP and DLNA (read-only). It finds NAS devices on your network automatically (address scan plus Bonjour/mDNS), or you type the address. Hidden shares (`video$`) and hidden folders can be added by name. You can use several NAS devices at once.
 
 **Also:** in-app updates from GitHub releases, local crash reports you can choose to send, English and Dutch, dark or pure black theme, app lock with fingerprint, a two-pane tablet layout. It needs Android 8.0 or newer.
 
