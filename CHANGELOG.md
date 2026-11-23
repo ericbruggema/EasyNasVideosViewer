@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.6.0: NAS and folders per profile (2026-11-23)
+
+**NAS and folders per profile**
+- Per profile, choose for each NAS whether the profile uses it, and which folders it shows: the NAS's own video folders or the profile's own choice, picked live on the NAS (hidden folders too).
+- Find it in the profile (Settings → Profiles → a profile → NAS devices and folders) or at the NAS (Settings → Connections → a NAS → Profiles).
+- A NAS you add while a profile is active belongs to that profile. Want another login per profile? Add the NAS again with that login.
+- Folders a profile picks are scanned too, even when the NAS itself uses other folders.
+
 ## v1.5.0: Profiles and an example that stays in view (2026-11-23)
 
 **Profiles**

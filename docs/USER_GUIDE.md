@@ -228,11 +228,11 @@ A profile is a set of settings with its own name, colour and letter, for example
 
 **Per profile:**
 - All gallery, preview, player, gesture, shuffle, preloading, file and appearance settings.
-- **Visible folders:** tick NAS devices or folders; videos elsewhere are hidden in Gallery, Folders, New, shuffle and random.
+- **NAS devices and folders:** per NAS, whether this profile uses it, and either the NAS's own video folders or the profile's own folders (picked live on the NAS, hidden ones too). Open it from the profile, or from Settings → Connections → a NAS → Profiles. A NAS you add while a profile is active belongs to that profile. For a different login per profile, add the NAS again with that login.
 - **Allowed file actions:** move and copy, delete, rename, and save/download/share can each be switched off. Their buttons disappear.
 - **PIN:** asked when someone switches away from this profile. Handy for a kids profile.
 
-Connections, cache, updates, app lock and hiding from the phone gallery are shared by all profiles.
+The connection details themselves, cache, updates, app lock and hiding from the phone gallery are shared by all profiles.
 
 **Switch:**
 - Tap the round letter at the top of the Gallery (shown once you have two profiles) and pick a profile.
