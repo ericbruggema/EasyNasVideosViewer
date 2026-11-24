@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.8.1: Lengths for older formats (2026-11-24)
+
+**Fixed**
+- Older formats (AVI, MPEG and other files Android cannot read itself) showed no length on their tile until you played them. The app now asks VLC for the length right after making the thumbnail, also for thumbnails made earlier.
+
+**Docs**
+- New gallery screenshot: the test videos no longer have their file name drawn into the picture, so each tile shows its name once, as with real videos.
+
 ## v1.8.0: Tips and what's new (2026-11-24)
 
 **New**
