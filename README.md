@@ -36,6 +36,8 @@ Downloads and documentation for EasyNasVideosViewer, a native Android app for ph
 
 **Profiles:** switch in one tap between sets of settings, each with its own look, visible folders, allowed file actions and an optional PIN (for example a kids profile). Launcher shortcuts open the app in a profile.
 
+**Languages:** English and Dutch, from plain language files you can edit on the phone or extend with a new language ([how](docs/TRANSLATING.md)).
+
 **Make it yours:** dark, pure black or light theme, 9 accent colours or your wallpaper's colours, five icon styles, text size, rounded or square tiles, and switches for almost every feature. Settings show a live example that stays in view while you change options, and a sample next to each choice.
 
 **Also:** in-app updates from GitHub releases, local crash reports you can choose to send, English and Dutch, app lock with fingerprint, a two-pane tablet layout. It needs Android 8.0 or newer.

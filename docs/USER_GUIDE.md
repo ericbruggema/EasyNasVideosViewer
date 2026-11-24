@@ -213,8 +213,10 @@ Open Settings from the gear icon. Use **Find a setting** to search, and **Reset 
 | File actions | Confirm delete, recycle bin or permanent delete, what happens after a move, number of recent folders, save location |
 | Cache and indexing | Thumbnail cache limit, scan at start, idle background scan, background thumbnails (optionally only while charging), clear caches |
 | Privacy | App lock with fingerprint or PIN, hide saved videos from the phone gallery, blank app-switcher preview, hidden folders |
-| Appearance | Theme (dark, pure black, light, follow phone), accent colour (9 colours, or taken from your wallpaper on Android 12+), icon style (filled, outlined, rounded, sharp, two-tone), text size, labels under the tab icons, animations, language (English or Dutch) |
+| Appearance | Theme (dark, pure black, light, follow phone), accent colour (9 colours, or taken from your wallpaper on Android 12+), icon style (filled, outlined, rounded, sharp, two-tone), text size, labels under the tab icons, animations, language (English, Dutch, or a language file you load) |
 | About and updates | Version, update check, GitHub access token, crash reports |
+
+**Languages:** the app comes in English and Dutch. All texts are in language files you can change: Appearance → **Language files** → *Save* the file, edit it in any text editor, then *Load* it again. A file for a new language (for example `de.lang`) adds that language to the list. See [Translating](TRANSLATING.md).
 
 ## 11. Profiles
 

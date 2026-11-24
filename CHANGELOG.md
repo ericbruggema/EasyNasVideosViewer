@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.7.0: Language files (2026-11-24)
+
+**New**
+- Language files: every text of the app now comes from plain text files (English and Dutch). Settings → Appearance → Language files: save the file, edit it in any text editor and load it again. A file for a new language (for example `de.lang`) adds that language to the list. Missing texts show in English. See docs/TRANSLATING.md.
+
+**Fixed**
+- Error messages from the NAS (wrong password, no access, NAS not reachable…) were always in English; they now follow the app language.
+- Removing a NAS happened with one tap on the bin icon; the app now asks first.
+- Messages on screens other than the gallery could show under Android's buttons.
+- A missing space in "Profiles: …" under each NAS in Connections.
+
 ## v1.6.1: Last items no longer under the system buttons (2026-11-24)
 
 **Fixed**
