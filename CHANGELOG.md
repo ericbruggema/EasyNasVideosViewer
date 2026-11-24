@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.8.2: Info card while holding a tile (2026-11-24)
+
+**Fixed**
+- Holding a tile showed the details card only for a flash when the hold started selecting (the default "Show info and select"). The card now stays while your finger rests on the tile, and closes when you lift it.
+- The "What's new" page of 1.8.1 showed only its first line; the rest of the list is back. A new check stops a text in a language file from running over two lines.
+
+**Docs**
+- All screenshots with videos in them are new: the test videos no longer have their name drawn into the picture, so each tile shows its name once, as with real videos. About and the tips page show the current version.
+
 ## v1.8.1: Lengths for older formats (2026-11-24)
 
 **Fixed**

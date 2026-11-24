@@ -53,3 +53,5 @@ The `welcome.*` and `tip.*` keys are the start screen. `welcome.new_text` lists 
 - every key used in the code is in `en.lang`;
 - every built-in language has exactly the same keys as English, with the same `{placeholders}`;
 - no text needs a space at its start or end.
+- every line is a `key = text`, a comment or empty: a text never spans two lines (use `
+`).
