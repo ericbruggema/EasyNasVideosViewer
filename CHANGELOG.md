@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.6.1: Last items no longer under the system buttons (2026-11-24)
+
+**Fixed**
+- Long lists (for example picking folders on a NAS with many folders) could end under Android's buttons, so the last item couldn't be tapped. Every scrolling page now ends with free space the height of the system buttons (three buttons or the gesture bar); when everything fits, nothing changes.
+
 ## v1.6.0: NAS and folders per profile (2026-11-23)
 
 **NAS and folders per profile**
