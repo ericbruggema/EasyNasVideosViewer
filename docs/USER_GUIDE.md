@@ -216,6 +216,10 @@ Open Settings from the gear icon. Use **Find a setting** to search, and **Reset 
 | Appearance | Theme (dark, pure black, light, follow phone), accent colour (9 colours, or taken from your wallpaper on Android 12+), icon style (filled, outlined, rounded, sharp, two-tone), text size, labels under the tab icons, animations, language (English, Dutch, or a language file you load) |
 | About and updates | Version, update check, GitHub access token, crash reports |
 
+**Tips and what's new:** the first time you open the app it shows a welcome page, what's new in this version and eight short tips. After each update it shows what's new and the tips once more. Tap **Skip** to close them at any time. Open them again under **Settings → About and updates → Tips and what's new**, or switch off showing them after updates with **Tips and what's new after an update**.
+
+![Tips and what's new](screenshots/tips.png)
+
 **Languages:** the app comes in English and Dutch. All texts are in language files you can change: Appearance → **Language files** → *Save* the file, edit it in any text editor, then *Load* it again. A file for a new language (for example `de.lang`) adds that language to the list. See [Translating](TRANSLATING.md).
 
 ## 11. Profiles

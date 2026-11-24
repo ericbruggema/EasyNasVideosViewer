@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.8.0: Tips and what's new (2026-11-24)
+
+**New**
+- Tips and what's new: the first time you open the app it shows a welcome page, what's new and eight short tips (holding a tile, swiping in the player, shuffle, favourite folders, offline videos, profiles, the live examples in Settings, language files). After each update it shows what's new and the tips once. Tap Skip to close them at any time.
+- Open them again under Settings → About and updates → Tips and what's new. Switch off showing them after updates with "Tips and what's new after an update".
+- All texts of this screen are in the language files (English and Dutch).
+
 ## v1.7.0: Language files (2026-11-24)
 
 **New**

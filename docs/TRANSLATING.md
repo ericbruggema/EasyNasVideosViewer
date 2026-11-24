@@ -42,6 +42,11 @@ The app also reads every `.lang` file in `Android/data/app.easynas.videos/files/
 
 The new language appears under Settings → Appearance → Language. With **Follow phone**, the app picks it when the phone is set to that language.
 
+## Tips and what's new
+
+The `welcome.*` and `tip.*` keys are the start screen. `welcome.new_text` lists what changed in the current version; change it with every release. A line starting with `•` and `
+` between the lines gives a list.
+
 ## Checks
 
 `./gradlew testDebugUnitTest` (LangTest) checks that:
