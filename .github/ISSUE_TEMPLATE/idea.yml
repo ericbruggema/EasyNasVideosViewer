@@ -1,0 +1,11 @@
+name: Idea or translation
+description: Suggest a feature, or share a language file
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like the app to do, and when would you use it? For a translation, attach your .lang file (see docs/TRANSLATING.md).
+    validations:
+      required: true

@@ -14,9 +14,10 @@ All screenshots are from a phone running the app against a test NAS.
 7. [New tab](#7-new-tab)
 8. [Offline videos](#8-offline-videos)
 9. [Tablets](#9-tablets)
-10. [Settings](#10-settings) · [Profiles](#11-profiles)
-11. [Updates and crash reports](#12-updates-and-crash-reports)
-12. [Troubleshooting](#13-troubleshooting)
+10. [Settings](#10-settings)
+11. [Profiles](#11-profiles)
+12. [Updates and crash reports](#12-updates-and-crash-reports)
+13. [Troubleshooting](#13-troubleshooting)
 
 ---
 
@@ -214,7 +215,7 @@ Open Settings from the gear icon. Use **Find a setting** to search, and **Reset 
 | Cache and indexing | Thumbnail cache limit, scan at start, idle background scan, background thumbnails (optionally only while charging), clear caches |
 | Privacy | App lock with fingerprint or PIN, hide saved videos from the phone gallery, blank app-switcher preview, hidden folders |
 | Appearance | Theme (dark, pure black, light, follow phone), accent colour (9 colours, or taken from your wallpaper on Android 12+), icon style (filled, outlined, rounded, sharp, two-tone), text size, labels under the tab icons, animations, language (English, Dutch, or a language file you load) |
-| About and updates | Version, update check, GitHub access token, crash reports |
+| About and updates | Version, tips and what's new, update check, crash reports |
 
 **Tips and what's new:** the first time you open the app it shows a welcome page, what's new in this version and eight short tips. After each update it shows what's new and the tips once more. Tap **Skip** to close them at any time. Open them again under **Settings → About and updates → Tips and what's new**, or switch off showing them after updates with **Tips and what's new after an update**.
 
@@ -251,14 +252,9 @@ The connection details themselves, cache, updates, app lock and hiding from the 
 |---|---|
 | ![About](screenshots/about.png) | ![Crash report](screenshots/crash-report.png) |
 
-**Updates.** The app can look for a new version on GitHub once a day and install it for you. Because the download repository is private, it needs a read-only GitHub access token:
+**Updates.** Once a day the app asks GitHub whether there is a newer version (switch this off under **Settings → About and updates → Check for updates**). When there is one, a dialog shows what's new with an **Install** button: the app downloads the APK and hands it to Android's installer. The first time, Android asks you to allow installs from this app. You can also check by hand with **Check for updates now**, or open the release page with **Download manually**.
 
-1. On github.com open **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
-2. Under **Repository access** pick *Only select repositories* → **EasyNasVideosViewer** (the download repository, not -source).
-3. Under **Permissions → Contents** choose **Read-only**. Nothing else is needed.
-4. Copy the token, then in the app open **Settings → About and updates → GitHub access token** and paste it. It is stored encrypted on the device.
-
-When a new version is found, a dialog shows what's new with an **Install** button. The first time, Android asks you to allow installs from this app. Without a token, use **Download manually** to open the release page in the browser.
+The check only reads the public [releases page](https://github.com/ericbruggema/EasyNasVideosViewer/releases); it sends nothing about you or your NAS. No GitHub account or token is needed (versions before 1.8.3 asked for one; it is removed automatically).
 
 **Crash reports.** If the app closes unexpectedly, a report is saved on the device. At the next start the app asks whether you want to send it (by mail, chat or any app that shares text). It holds the app version, phone model and technical details, never logins or passwords. Nothing leaves the phone unless you send it. Old reports can be sent or deleted under **Settings → About and updates**.
 

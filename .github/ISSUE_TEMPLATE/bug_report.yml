@@ -1,0 +1,35 @@
+name: Something doesn't work
+description: A crash, an error message, or something that behaves wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings → About and updates
+      placeholder: "1.8.3"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone or tablet and Android version
+      placeholder: "Pixel 8, Android 15"
+  - type: input
+    id: nas
+    attributes:
+      label: NAS and connection type
+      placeholder: "Synology DS220+, SMB"
+  - type: textarea
+    id: crash
+    attributes:
+      label: Crash report (if the app closed)
+      description: At the next start the app offers to send the report; paste it here. It contains no logins or passwords.
+      render: text

@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.8.3: Public downloads, updates without a token (2026-11-29)
+
+**Public downloads**
+- This download repository is now public. The in-app update check and download no longer need a GitHub access token: the app checks once a day and installs a new version when you tap Install. A token from an earlier version is removed automatically, and the token setting is gone.
+- Each release now also has the APK's SHA-256 checksum and the language files (`en.lang`, `nl.lang`) for translators.
+
+**Docs**
+- New README: what you need (Android version, NAS and connection types), install in one minute, privacy and security, the permissions and why, how to check a download (signing certificate), and where to ask questions.
+- The translation guide now works without the source code: get the file from the app or a release.
+- Issue templates for problems and ideas.
+
 ## v1.8.2: Info card while holding a tile (2026-11-24)
 
 **Fixed**
