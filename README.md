@@ -51,6 +51,7 @@ Away from home? The app talks to your NAS directly, so it works over a VPN to yo
 - Full-screen player: swipe for next or previous, double-tap to skip, brightness and volume swipes, pinch-zoom up to 20×.
 - Shuffle, random, repeat and play again from the start; resume where you left off; a details button.
 - Pauses when another app, a call or the notification panel covers the player.
+- Shows the loading speed in a corner while a video starts or waits for data (or always), so you can see when the network is the bottleneck.
 - Two engines: Media3 for modern files, VLC fallback for AVI, MPEG, WMV, 3GP and older codecs, switched automatically.
 - Preloads the next video so swiping starts at once.
 

@@ -135,6 +135,10 @@ The bottom bar has sound on/off, repeat, shuffle, screen rotation lock and **pla
 
 ![Player details](screenshots/player-details.png)
 
+**Loading speed.** While a video starts or waits for data, the top-right corner shows how fast it arrives from the NAS and how many seconds are already loaded ahead, for example `↓ 2.4 MB/s · 18 s`. If videos load slowly, this tells you whether the network is the cause. Choose **While loading** (default), **Always** or **Off** under **Settings → Player → Loading speed**. A video from the cache or an offline copy needs no NAS, so it shows 0 KB/s.
+
+![Loading speed](screenshots/player-speed.png)
+
 **Pause when covered.** When another app, a call or the notification panel covers the player, the video pauses, and it plays on when the player is back in front. Leaving the app pauses it until you press play. Switch this off under **Settings → Player → Pause when something covers the player**.
 The title bar shows the position in the queue (for example 12 / 16) and which engine plays it.
 
@@ -207,7 +211,7 @@ Open Settings from the gear icon. Use **Find a setting** to search, and **Reset 
 | Connections | Add, edit or remove NAS devices and their video folders |
 | Gallery | File names and length on tiles, what holding a tile does (info and select, only info, only select), square or rounded tiles, details under thumbnails, grid size, subfolders as tiles |
 | Preview | Long-press preview, animated thumbnails, scrub preview, preview length |
-| Player | End of video (play next, repeat, stop), resume where you left off, skip time, start with sound, fill screen, rotation, keep screen on, pause when something covers the player, show or hide the play-again and details buttons, how long the controls stay visible |
+| Player | End of video (play next, repeat, stop), resume where you left off, skip time, start with sound, fill screen, rotation, keep screen on, pause when something covers the player, show or hide the play-again and details buttons, show the loading speed, how long the controls stay visible |
 | Gestures | Swipe direction, edge taps, double-tap skip, brightness and volume swipe, maximum zoom |
 | Shuffle and random | Include subfolders, avoid recent repeats |
 | Preloading | Off / Light / Full, preload previous, videos ahead, size limit |
@@ -270,4 +274,5 @@ The app explains connection problems in plain language with a suggested fix. The
 | Wrong user name or password | Log in with the same account you use for the NAS web page. |
 | No permission for this folder | Give the NAS account read (and write, to move or delete) rights on the shared folder. |
 | A video shows its format (MPG, AVI…) instead of a thumbnail | The thumbnail is still being made; old formats go through VLC and take a few seconds each. If it stays, the file may be damaged. |
+| Videos load slowly or stop to load | Turn on **Settings → Player → Loading speed → Always** and watch the corner. Below about 1 MB/s an HD video cannot keep up: move closer to the Wi-Fi router, use 5 GHz Wi-Fi, or check whether the NAS is busy (backups, indexing). With **Preloading** on, the next video is fetched in advance, so it starts at once. |
 | A video won't play | The app retries in VLC automatically. If both fail, the file may be damaged; try it on a computer. |

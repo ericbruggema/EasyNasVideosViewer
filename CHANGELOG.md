@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.9.0: Loading speed in the player (2026-12-01)
+
+**Loading speed in the player**
+- The top-right corner of the player shows how fast the video arrives from the NAS and how many seconds are loaded ahead, for example `↓ 2.4 MB/s · 18 s`. Handy when videos load slowly: you see at once whether the network is the cause.
+- By default it only shows while a video starts or waits for data. Choose **Always** or **Off** under Settings → Player → Loading speed.
+- User guide: a new troubleshooting line on what to do when videos load slowly.
+
+## v1.9.0: Loading speed in the player (2026-12-01)
+
+- The player shows the loading speed in the top-right corner: how fast the video arrives from the NAS, and how many seconds are loaded ahead (`↓ 2.4 MB/s · 18 s`). By default only while a video starts or waits for data; choose Always or Off under Settings → Player → Loading speed.
+- User guide: what to do when videos load slowly.
+
 ## v1.8.3: Public downloads, updates without a token (2026-11-29)
 
 **Public downloads**
